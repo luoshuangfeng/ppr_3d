@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 464" width="1040" height="464" role="img" aria-labelledby="title desc">
+<title id="title">Curl recovery on a uniform Kuhn mesh</title>
+<desc id="desc">Archived data. Weighted midpoint errors versus subdivisions per coordinate for original, paired and corrected PPR. Both axes are logarithmic.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#162c47">
+<text x="28" y="31" text-anchor="start" font-size="20" font-weight="600">Weighted midpoint error</text>
+<text x="1015" y="30" text-anchor="end" font-size="14" font-weight="400">Archived data</text>
+<polyline points="306.00,64.00 340.00,64.00" fill="none" stroke="#ad4b21" stroke-width="2.5" stroke-dasharray="7 4"/>
+<rect x="302.00" y="60.00" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="336.00" y="60.00" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<text x="353" y="69" text-anchor="start" font-size="15" font-weight="400">Original</text>
+<polyline points="454.00,64.00 488.00,64.00" fill="none" stroke="#385796" stroke-width="2.5" stroke-dasharray="3 3"/>
+<path d="M454.00,59.00 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M488.00,59.00 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<text x="501" y="69" text-anchor="start" font-size="15" font-weight="400">Paired</text>
+<polyline points="602.00,64.00 636.00,64.00" fill="none" stroke="#00796a" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="602.00" cy="64.00" r="4.5" fill="#00796a"/>
+<circle cx="636.00" cy="64.00" r="4.5" fill="#00796a"/>
+<text x="649" y="69" text-anchor="start" font-size="15" font-weight="400">Corrected</text>
+<text x="280" y="105" text-anchor="middle" font-size="17" font-weight="600">First family</text>
+<path d="M74 377 H486" stroke="#dce4eb"/>
+<text x="63" y="382" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−7</tspan></text>
+<path d="M74 327.4 H486" stroke="#dce4eb"/>
+<text x="63" y="332.4" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−6</tspan></text>
+<path d="M74 277.8 H486" stroke="#dce4eb"/>
+<text x="63" y="282.8" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−5</tspan></text>
+<path d="M74 228.2 H486" stroke="#dce4eb"/>
+<text x="63" y="233.2" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−4</tspan></text>
+<path d="M74 178.6 H486" stroke="#dce4eb"/>
+<text x="63" y="183.6" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−3</tspan></text>
+<path d="M74 129 H486" stroke="#dce4eb"/>
+<text x="63" y="134" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−2</tspan></text>
+<path d="M86 129 V388" stroke="#e9eff4"/>
+<text x="86" y="409" text-anchor="middle" font-size="14" font-weight="400">4</text>
+<path d="M163.6 129 V388" stroke="#e9eff4"/>
+<text x="163.6" y="409" text-anchor="middle" font-size="14" font-weight="400">8</text>
+<path d="M241.2 129 V388" stroke="#e9eff4"/>
+<text x="241.2" y="409" text-anchor="middle" font-size="14" font-weight="400">16</text>
+<path d="M318.8 129 V388" stroke="#e9eff4"/>
+<text x="318.8" y="409" text-anchor="middle" font-size="14" font-weight="400">32</text>
+<path d="M396.4 129 V388" stroke="#e9eff4"/>
+<text x="396.4" y="409" text-anchor="middle" font-size="14" font-weight="400">64</text>
+<path d="M474 129 V388" stroke="#e9eff4"/>
+<text x="474" y="409" text-anchor="middle" font-size="14" font-weight="400">128</text>
+<path d="M74 121 V388 H486" fill="none" stroke="#778ba0"/>
+<text x="280" y="442" text-anchor="middle" font-size="15" font-weight="400">Subdivisions per coordinate, n</text>
+<polyline points="86.00,148.41 163.60,159.83 241.20,174.11 318.80,190.31 396.40,206.76 474.00,222.86" fill="none" stroke="#ad4b21" stroke-width="2.5" stroke-dasharray="7 4"/>
+<rect x="82.00" y="144.41" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="159.60" y="155.83" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="237.20" y="170.11" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="314.80" y="186.31" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="392.40" y="202.76" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="470.00" y="218.86" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<polyline points="86.00,148.67 163.60,161.93 241.20,178.55 318.80,198.03 396.40,218.91 474.00,240.48" fill="none" stroke="#385796" stroke-width="2.5" stroke-dasharray="3 3"/>
+<path d="M86.00,143.67 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M163.60,156.93 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M241.20,173.55 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M318.80,193.03 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M396.40,213.91 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M474.00,235.48 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<polyline points="86.00,225.83 163.60,248.68 241.20,276.21 318.80,305.27 396.40,334.77 474.00,364.44" fill="none" stroke="#00796a" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="86.00" cy="225.83" r="4.5" fill="#00796a"/>
+<circle cx="163.60" cy="248.68" r="4.5" fill="#00796a"/>
+<circle cx="241.20" cy="276.21" r="4.5" fill="#00796a"/>
+<circle cx="318.80" cy="305.27" r="4.5" fill="#00796a"/>
+<circle cx="396.40" cy="334.77" r="4.5" fill="#00796a"/>
+<circle cx="474.00" cy="364.44" r="4.5" fill="#00796a"/>
+<text x="800" y="105" text-anchor="middle" font-size="17" font-weight="600">Second family</text>
+<path d="M594 377 H1006" stroke="#dce4eb"/>
+<text x="583" y="382" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−7</tspan></text>
+<path d="M594 327.4 H1006" stroke="#dce4eb"/>
+<text x="583" y="332.4" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−6</tspan></text>
+<path d="M594 277.8 H1006" stroke="#dce4eb"/>
+<text x="583" y="282.8" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−5</tspan></text>
+<path d="M594 228.2 H1006" stroke="#dce4eb"/>
+<text x="583" y="233.2" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−4</tspan></text>
+<path d="M594 178.6 H1006" stroke="#dce4eb"/>
+<text x="583" y="183.6" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−3</tspan></text>
+<path d="M594 129 H1006" stroke="#dce4eb"/>
+<text x="583" y="134" text-anchor="end" font-size="14" font-weight="400">10<tspan dy="-6" font-size="11">−2</tspan></text>
+<path d="M606 129 V388" stroke="#e9eff4"/>
+<text x="606" y="409" text-anchor="middle" font-size="14" font-weight="400">4</text>
+<path d="M683.6 129 V388" stroke="#e9eff4"/>
+<text x="683.6" y="409" text-anchor="middle" font-size="14" font-weight="400">8</text>
+<path d="M761.2 129 V388" stroke="#e9eff4"/>
+<text x="761.2" y="409" text-anchor="middle" font-size="14" font-weight="400">16</text>
+<path d="M838.8 129 V388" stroke="#e9eff4"/>
+<text x="838.8" y="409" text-anchor="middle" font-size="14" font-weight="400">32</text>
+<path d="M916.4 129 V388" stroke="#e9eff4"/>
+<text x="916.4" y="409" text-anchor="middle" font-size="14" font-weight="400">64</text>
+<path d="M994 129 V388" stroke="#e9eff4"/>
+<text x="994" y="409" text-anchor="middle" font-size="14" font-weight="400">128</text>
+<path d="M594 121 V388 H1006" fill="none" stroke="#778ba0"/>
+<text x="800" y="442" text-anchor="middle" font-size="15" font-weight="400">Subdivisions per coordinate, n</text>
+<polyline points="606.00,138.90 683.60,152.76 761.20,168.28 838.80,184.62 916.40,200.81 994.00,216.61" fill="none" stroke="#ad4b21" stroke-width="2.5" stroke-dasharray="7 4"/>
+<rect x="602.00" y="134.90" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="679.60" y="148.76" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="757.20" y="164.28" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="834.80" y="180.62" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="912.40" y="196.81" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<rect x="990.00" y="212.61" width="8" height="8" fill="white" stroke="#ad4b21" stroke-width="2"/>
+<polyline points="606.00,139.11 683.60,154.82 761.20,173.26 838.80,193.63 916.40,214.98 994.00,236.82" fill="none" stroke="#385796" stroke-width="2.5" stroke-dasharray="3 3"/>
+<path d="M606.00,134.11 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M683.60,149.82 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M761.20,168.26 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M838.80,188.63 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M916.40,209.98 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<path d="M994.00,231.82 l5,9 h-10 Z" stroke="#385796" fill="white" stroke-width="2"/>
+<polyline points="606.00,181.82 683.60,204.65 761.20,231.77 838.80,260.59 916.40,290.01 994.00,319.68" fill="none" stroke="#00796a" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="606.00" cy="181.82" r="4.5" fill="#00796a"/>
+<circle cx="683.60" cy="204.65" r="4.5" fill="#00796a"/>
+<circle cx="761.20" cy="231.77" r="4.5" fill="#00796a"/>
+<circle cx="838.80" cy="260.59" r="4.5" fill="#00796a"/>
+<circle cx="916.40" cy="290.01" r="4.5" fill="#00796a"/>
+<circle cx="994.00" cy="319.68" r="4.5" fill="#00796a"/>
+</g></svg>
