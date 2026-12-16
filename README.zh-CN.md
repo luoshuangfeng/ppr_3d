@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-这里复现论文 *Superconvergent curl recovery and adaptive refinement for tetrahedral edge elements in time-harmonic Maxwell problems* 算例二中的非齐次切向边界问题。对两类最低次 Nédélec 四面体棱元，分别在同一份有限元解上比较原始 PPR、仅配对和完整校正的恢复精度。
+这里复现论文 *Superconvergent curl recovery for tetrahedral edge elements in time-harmonic Maxwell problems* 算例二中的非齐次切向边界问题。对两类最低次 Nédélec 四面体棱元，分别在同一份有限元解上比较原始 PPR、仅配对和完整校正的恢复精度。
 
 ![存档数据绘制的三种恢复结果](reference/convergence.svg)
 

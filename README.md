@@ -2,7 +2,7 @@
 
 [中文说明](README.zh-CN.md)
 
-How much does boundary correction improve a recovered curl when reflection pairing is unavailable? This repository reproduces the nonhomogeneous quadratic test in **Example 2** of *Superconvergent curl recovery and adaptive refinement for tetrahedral edge elements in time-harmonic Maxwell problems* by Shuangfeng Luo, Yuying Wang and Wei Yang.
+How much does boundary correction improve a recovered curl when reflection pairing is unavailable? This repository reproduces the nonhomogeneous quadratic test in **Example 2** of *Superconvergent curl recovery for tetrahedral edge elements in time-harmonic Maxwell problems* by Shuangfeng Luo, Yuying Wang and Wei Yang.
 
 For each mesh and Nédélec family, the code solves the same three-dimensional problem once and applies three versions of polynomial-preserving recovery (PPR) to that solution. The fully corrected version requires one additional solve with the same constrained matrix.
 
